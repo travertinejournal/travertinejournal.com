@@ -13,6 +13,10 @@ CR={int(r['no']):r for r in csv.DictReader(open('/home/claude/photos/credits.csv
 by=lambda k:f'<figcaption>Photo: <a href="{CR[SRC[k]]["link"]}">{CR[SRC[k]]["photographer"]}</a> / Unsplash</figcaption>'
 ORDER=('materials-that-make-a-home-feel-expensive','calacatta-or-carrara-marble','how-to-choose-linen-curtains','how-to-light-a-living-room','luxury-hotel-design-ideas','quiet-luxury-interior-design')
 e=html.escape
+def clean(t):  # public version: addresses without .html, and paths from the site root
+    t=re.sub(r'(travertinejournal\.com(?:/|%2F)[a-z0-9-]+)\.html',r'\1',t)
+    t=re.sub(r'href="([a-z0-9-]+)\.html(#[^"]*)?"',lambda m:f'href="/{"" if m[1]=="index" else m[1]}{m[2] or ""}"',t)
+    return re.sub(r'(href|src)="((?:img|fonts)/[^"]+|style\.css|site\.js|feed\.xml)"',r'\1="/\2"',t)
 slug=lambda t:re.sub('[^a-z0-9]+','-',html.unescape(t).lower().replace('é','e')).strip('-')
 day=lambda a,f='%-d %B %Y':datetime.date.fromisoformat(a['date']).strftime(f)
 def share(a):
@@ -73,7 +77,7 @@ def page(f,title,desc,body,og='cover',typ='website',ld=None):
 <script src="site.js" defer></script>
 </body>
 </html>'''
-    if LIVE:doc=doc.replace('href="index.html"','href="/"')
+    if LIVE:doc=clean(doc)
     open(f'{OUT}/{f}','w').write(re.sub(r'\n\n+','\n',doc))
 def card(k,sec,title,txt,alt,url=None,ar='3 / 2',pos=None,h='h3',meta=''):
     t=f'<a href="{url}">{e(title)}</a>' if url else e(title);i=im(k,alt,ar,pos)
@@ -134,6 +138,9 @@ def main():
     open(OUT+'/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n')
     if LIVE:open(OUT+'/CNAME','w').write('travertinejournal.com\n');open(OUT+'/.nojekyll','w').write('')
 main()
+if LIVE:
+    for f in ('sitemap.xml','feed.xml'):
+        t=open(f'{OUT}/{f}').read();open(f'{OUT}/{f}','w').write(clean(t))
 # check every local link, image and anchor
 bad=0
 for f in glob.glob(OUT+'/*.html'):
@@ -141,6 +148,7 @@ for f in glob.glob(OUT+'/*.html'):
     for u in re.findall(r'(?:href|src)="([^"]+)"',s):
         if u.startswith(('http','mailto')):continue
         p,_,h=u.partition('#');t=f'{OUT}/{p}' if p else f
+        t=t if os.path.exists(t) else t+'.html'
         if not os.path.exists(t):print('MISSING',f,u);bad=1
         elif h and f'id="{h}"' not in open(t).read():print('NO ANCHOR',f,u);bad=1
 print('pages',len(glob.glob(OUT+'/*.html')),'links ok' if not bad else 'PROBLEMS')
