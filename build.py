@@ -73,6 +73,7 @@ def page(f,title,desc,body,og='cover',typ='website',ld=None):
 <script src="site.js" defer></script>
 </body>
 </html>'''
+    if LIVE:doc=doc.replace('href="index.html"','href="/"')
     open(f'{OUT}/{f}','w').write(re.sub(r'\n\n+','\n',doc))
 def card(k,sec,title,txt,alt,url=None,ar='3 / 2',pos=None,h='h3',meta=''):
     t=f'<a href="{url}">{e(title)}</a>' if url else e(title);i=im(k,alt,ar,pos)
