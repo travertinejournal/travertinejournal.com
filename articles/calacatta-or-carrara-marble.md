@@ -6,7 +6,7 @@ also: rooms
 cover: marble-kitchen
 pos: 50% 62%
 alt: Kitchen with a veined white marble splashback, dark wood and brass taps
-date: 2026-12-16
+date: 2026-11-20
 ---
 Two names appear in almost every conversation about white marble. Calacatta and Carrara both come from the mountains around the Italian town of Carrara, and in a small sample they can look surprisingly similar. Seen as full slabs, they create two very different rooms.
 

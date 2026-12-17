@@ -6,7 +6,7 @@ also: rooms
 cover: living-lamps
 pos: 50% 60%
 alt: Large living room with a beaded chandelier, an arc lamp and a stone table lamp
-date: 2026-12-16
+date: 2026-11-30
 ---
 Living rooms change character more often than any other part of the house. They hold morning coffee, homework, films and long conversations, and a single ceiling light gives all of them the same flat brightness.
 

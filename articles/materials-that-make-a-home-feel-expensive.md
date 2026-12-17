@@ -6,7 +6,7 @@ also: style
 cover: cover
 pos: 66% 50%
 alt: Round stone vase with bare branches in front of soft linen curtains
-date: 2026-12-16
+date: 2026-11-17
 ---
 Walk into a room that feels expensive and your hands usually want to confirm what your eyes have noticed. The table is cool and solid, the sofa has depth, and the cabinet door closes with a quiet weight. Colour and furniture matter, yet materials give a home this sense of quality, and designers return to a small group of them in almost every style.
 

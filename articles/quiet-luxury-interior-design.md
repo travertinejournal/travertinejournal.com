@@ -6,7 +6,7 @@ also: materials
 cover: oak-living
 pos: 50% 70%
 alt: Calm living room with oak walls, a cream sofa and a solid wood coffee table
-date: 2026-12-16
+date: 2026-12-08
 ---
 Some rooms impress you immediately, and others grow on you through an afternoon. Quiet luxury belongs to the second kind. Its quality sits in the way a door closes, the line of the wood grain and the weight of a curtain, and you discover these things one at a time.
 

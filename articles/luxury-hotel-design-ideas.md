@@ -6,7 +6,7 @@ also: style
 cover: hotel-lounge
 pos: 50% 70%
 alt: Double-height hotel-style lounge with woven pendants, tan sofas and tall plants
-date: 2026-12-16
+date: 2026-12-12
 ---
 The best hotels begin to relax you in the first minute. The light is low, the air carries a soft scent, and every object seems to have a reason for being there. Much of that feeling comes from decisions you can repeat at home, in any size of room.
 

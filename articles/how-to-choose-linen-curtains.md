@@ -6,7 +6,7 @@ also: materials
 cover: linen-room
 pos: 30% 36%
 alt: Pale linen curtains beside a cream sofa and a curved wooden coffee table
-date: 2026-12-16
+date: 2026-11-24
 ---
 Curtains cover more of a room than almost any other fabric, and they change how everything around them looks. Linen does the job with particular grace. It filters daylight softly, moves with the air and brings a natural texture to rooms full of smooth surfaces.
 
