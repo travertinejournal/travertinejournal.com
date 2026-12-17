@@ -2,7 +2,7 @@
 import csv,re,os,sys,shutil,glob,html,json,markdown,cv2,datetime,email.utils
 from urllib.parse import quote
 LIVE='--live' in sys.argv;URL='https://travertinejournal.com/';OUT='public'
-SHORT='oYHE8SlO1cY'
+SHORT='zy48MW9eoQ8'
 MAIL=''        # the sign-up form address from the email service; while empty, the live site shows YouTube in place of the form
 EMAIL=''       # the public contact address; while empty, the live Contact page points to YouTube
 MAIL_FIELD='subscriber[email]'
@@ -26,7 +26,7 @@ def share(a):
 def form(i):
     return f'<form class="sub" id="{i}" method="post" action="{e(MAIL)}"'+('' if MAIL else ' data-preview')+f'><label for="{i}-e">Your email address</label><div><input id="{i}-e" type="email" name="{MAIL_FIELD}" required autocomplete="email" placeholder="name@example.com"><button class="btn">Subscribe</button></div><p class="note" role="status">You can unsubscribe at any time. Read our <a href="privacy.html">Privacy Policy</a>.</p></form>'
 def play(cls=''):
-    return f'<div class="short {cls}"><a href="https://www.youtube.com/shorts/{SHORT}" data-yt="{SHORT}" data-title="3 Details That Make a Living Room Look Expensive">{im("short","Play the video: 3 Details That Make a Living Room Look Expensive","9 / 16")}<span class="play" aria-hidden="true"></span><b>3 details that look expensive</b></a></div>'
+    return f'<div class="short {cls}"><a href="https://www.youtube.com/shorts/{SHORT}" data-yt="{SHORT}" data-title="Why Some Rooms Feel Right: 6 Interior Design Rules">{im("short-rooms","Play the video: Why Some Rooms Feel Right: 6 Interior Design Rules","9 / 16")}<span class="play" aria-hidden="true"></span><b>Why some rooms feel right</b></a></div>'
 band=lambda:f'<section class="band" id="subscribe"><div class="wrap"><div><h2>Follow the journal</h2><p>Short films about beautiful rooms appear on our YouTube channel.</p></div><p><a class="btn" href="{YT}?sub_confirmation=1">Subscribe on YouTube</a></p></div></section>' if LIVE and not MAIL else f'<section class="band" id="subscribe"><div class="wrap"><div><h2>New stories in your inbox</h2><p>We will send you an email each time a new story appears in the journal.</p></div>{form("join")}</div></section>'
 def size(k):h,w=cv2.imread(f'static/img/{k}.jpg').shape[:2];return w,h
 def im(k,alt,ar=None,pos=None,lazy=True,cls=''):
@@ -88,7 +88,7 @@ def main():
     shutil.rmtree(OUT,ignore_errors=True);shutil.copytree('static',OUT);A=sorted(load(),key=lambda a:a['date'],reverse=True);S={a['slug']:a for a in A};m,li,ho,qu=(S[k] for k in ('materials-that-make-a-home-feel-expensive','how-to-light-a-living-room','luxury-hotel-design-ideas','quiet-luxury-interior-design'));c,l=A[:2]
     mats=''.join(f'<a href="{m["url"]}#{i}">{im("m-"+i,n,"2 / 3")}<span>{n}</span></a>' for i,n in (('marble','Marble'),('travertine','Travertine'),('walnut','Walnut'),('oak','Oak'),('brass','Brass'),('boucle','Bouclé'),('linen','Linen')))
     rooms=''.join(f'<a href="rooms.html#{n.lower().replace(" ","-")}">{im(k,a,"3 / 4",p)}<span>{n}</span></a>' for k,n,a,p in (('fireplace-living','Living rooms','Living room with two cream sofas and a fireplace','50% 50%'),('oak-dining','Dining rooms','Oak dining table beside tall windows','46% 50%'),('room-kitchen','Kitchens','Open kitchen with a pale marble island and brass pendants','92% 50%'),('quiet-corner','Quiet corners','Woven armchair in front of a bookcase in low sunlight','66% 50%')))
-    watch=f'<section class="dark"><div class="wrap watch">{play()}<div><p class="lab">Watch</p><h2>3 Details That Make a Living Room Look Expensive</h2><p>A short film about the rug, the curtains and the light, and the small choices that change a whole room.</p><p class="acts"><a class="btn" href="{YT}?sub_confirmation=1">Subscribe on YouTube</a><a href="https://www.youtube.com/shorts/{SHORT}">Watch it on YouTube</a></p></div></div></section>'
+    watch=f'<section class="dark"><div class="wrap watch">{play()}<div><p class="lab">Watch</p><h2>Why Some Rooms Feel Right: 6 Interior Design Rules</h2><p>Step inside a travertine vase and walk through six rooms. Each one shows a simple rule for lighting, colour, mirrors, windows, contrast or harmony.</p><p class="acts"><a class="btn" href="{YT}?sub_confirmation=1">Subscribe on YouTube</a><a href="https://www.youtube.com/shorts/{SHORT}">Watch it on YouTube</a></p></div></div></section>'
     page('index.html','The Travertine Journal: Interior Design, Materials and Beautiful Homes','Interior design ideas, fine materials and beautiful homes, with guides to marble, travertine, linen, lighting and rooms that feel calm and luxurious.',f'''<section class="cover">{im(m['cover'],m['alt'],pos=m['pos'],lazy=False)}<div class="glass"><p class="lab">Materials</p><h1><a href="{m['url']}">{m['title']}</a></h1><p>{m['excerpt']}</p><a class="btn" href="{m['url']}">Read the story</a></div></section>
 <section class="wrap pad"><div class="head"><h2>New in the journal</h2><a href="blog.html">See every story</a></div><div class="duo"><div>{ac(c)}</div><div>{ac(l,ar="4 / 5",pos=l["pos"])}</div></div></section>
 <section class="sand"><div class="wrap pad"><div class="head"><h2>The material library</h2><a href="materials.html">Explore materials</a></div><div class="mats">{mats}</div></div></section>
