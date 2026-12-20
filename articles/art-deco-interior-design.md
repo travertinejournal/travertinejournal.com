@@ -79,11 +79,11 @@ A mirror of interlocking gold rings hangs above a carved gilt sideboard, flanked
 
 A black and white checkerboard floor runs down a dark hallway lined with painted floral walls, its pattern drawing the eye to the door at the end. A graphic floor gives an entrance instant period character.
 
-### 7. A bathroom in black frames and white tile
+### 7. A mustard velvet tub chair against navy
 
-@pin 564427765802963327
+@pin 564427765802963317
 
-Two tall black-framed mirrors with stepped tops hang above a pair of copper basins on a black vanity, against white bevelled tiles and lantern sconces. Stepped mirror tops echo the skyscraper silhouettes of the 1930s.
+A scalloped mustard velvet tub chair sits against deep navy walls, beside a brass giraffe side table and a mirror of concentric gold rings. Mustard and navy is a warmer take on the classic Deco contrast, and a single shell-backed chair can carry the look in a corner.
 
 ### 8. Black lacquer and antique mirror in the kitchen
 
@@ -111,11 +111,11 @@ Black bookcases with brass picture lights line a library on a blue Greek key rug
 
 Curved shelves trimmed in gold fill an arched niche beside a cream armchair, with a few objects placed on each level. Rounded shelving softens a corner and shows off objects like a jeweller's window.
 
-### 12. An arched mural and two pink chairs
+### 12. A round mural framed in green mouldings
 
-@pin 757801074818468124
+@pin 564427765802963311
 
-A graphic mural of black arches frames two blush armchairs and a pedestal table, with a tall lantern glowing between them. A painted or papered arch can give a plain wall the architecture of the period.
+A circular mural of tropical birds is set into deep green panelled walls with ornate plaster mouldings, above a pair of rounded orange velvet chairs. A round picture inside a square panel is a classic Deco way to frame art.
 
 ### 13. A grand staircase under an arch
 
