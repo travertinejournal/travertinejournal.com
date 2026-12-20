@@ -55,7 +55,7 @@ def load():
         def vid(m):
             i,kind,pk,t=m[1],m[2],m[3],m[4];u=f'https://www.youtube.com/shorts/{i}' if kind=='short' else f'https://www.youtube.com/watch?v={i}'
             V.append(f'<figure class="vid"><div class="short{" wide" if kind=="wide" else ""}"><a href="{u}" data-yt="{i}" data-title="{e(t)}">{im(pk,"Play the video: "+t,"9 / 16" if kind=="short" else "16 / 9")}<span class="play" aria-hidden="true"></span></a></div><figcaption>Watch: {e(t)}</figcaption></figure>');return f'VIDEO{len(V)-1}'
-        b=re.sub(r'^@pin (\d+)$',lambda m:f'\n<figure class="pinembed"><a data-pin-do="embedPin" data-pin-width="large" href="https://www.pinterest.com/pin/{m[1]}/">View this photo on Pinterest</a></figure>\n',b,flags=re.M)
+        b=re.sub(r'^@pin (\d+)$',lambda m:f'\n<figure class="pinembed"><a data-pin-do="embedPin" data-pin-lang="en" data-pin-width="large" href="https://www.pinterest.com/pin/{m[1]}/">View this photo on Pinterest</a></figure>\n',b,flags=re.M)
         b=re.sub(r'^@video (\S+) (short|wide) (\S+) (.+)$',vid,b,flags=re.M)
         x=markdown.markdown(b,extensions=['attr_list','sane_lists'])
         x=re.sub(r'<p>VIDEO(\d+)</p>',lambda m:V[int(m[1])],x)
