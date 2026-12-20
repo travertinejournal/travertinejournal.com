@@ -92,3 +92,4 @@ main:has(>.split:last-child)+.band{background:var(--paper)}
 .story .hero{max-width:1000px}
 
 .text h3{font-family:Cormorant,Georgia,serif;font-weight:600;font-size:clamp(25px,2.3vw,31px);line-height:1.2;margin:1.6em 0 .5em;color:var(--ink,#211b17)}
+.pinembed{display:flex;justify-content:center;margin:2.2em auto;min-height:320px}.pinembed>a{font:500 15px DM,Arial,sans-serif;color:var(--ink,#211b17)}.pinembed>span{max-width:100%!important}
