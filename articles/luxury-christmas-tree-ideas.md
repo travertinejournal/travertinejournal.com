@@ -3,9 +3,9 @@ meta: Luxury Christmas tree ideas for an elegant home: velvet ribbon bows, a two
 excerpt: A beautiful tree begins with restraint: one palette, generous velvet and thousands of small warm lights.
 section: style
 also: light
-cover: xmas-velvet-tree
+cover: velvet-bows
 pos: 50% 45%
-alt: Christmas tree with red velvet bows and baubles against a dark navy panelled wall with a gilded mirror
+alt: Red velvet ribbon bows with long tails on a Christmas tree with warm white lights
 date: 2026-12-20
 ---
 The most memorable Christmas trees share a quiet confidence. They glow from deep inside the branches, they carry one colour story from the top to the floor, and every ornament looks as though it was chosen for its exact spot. The effect feels luxurious, yet it rests on a handful of decisions you can make in a single afternoon.
@@ -24,7 +24,7 @@ Write the palette down and take it shopping with you. A short list keeps every p
 
 Velvet ribbon brings instant depth, because the pile absorbs light in the folds and gleams on the raised edges. Choose a width of around 6 to 8 centimetres for full-size bows, with a wired edge that lets you shape each loop and tail exactly where you want it.
 
-![Red velvet ribbon bows with long tails on a Christmas tree with warm white lights](velvet-bows|3 / 2)
+![Christmas tree with red velvet bows and baubles against a dark navy panelled wall with a gilded mirror](xmas-velvet-tree|4 / 5)
 
 Tie the bows with tails of 30 to 40 centimetres and let them fall vertically between the branches. Space them evenly around the tree, turning it as you work, and tuck a few deeper inside so the tree looks full from every angle. A tree of around two metres usually needs twelve to fifteen bows.
 
