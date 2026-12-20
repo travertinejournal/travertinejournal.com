@@ -1,8 +1,8 @@
 title: How to Choose a Living Room Rug: Size, Fibre and Placement
 meta: Learn how to choose a living room rug with clear advice on size, placement, wool, jute and silk, hand-knotted weaves, pattern, rug pads and daily care.
 excerpt: The right size, an honest fibre and a good pad make a rug feel like the foundation of the room.
-section: rooms
-also: materials
+section: materials
+also: rooms
 cover: rug-persian
 pos: 50% 88%
 alt: Cream modular sofa and round wooden tables on a patterned red rug

@@ -1,8 +1,8 @@
 title: How to Choose Linen Curtains: Weight, Lining and Length
 meta: Learn how to choose linen curtains with the right fabric weight, lining, fullness and length, plus simple measurements for a tall, soft and beautifully finished window.
 excerpt: Generous fabric, a good lining and a hem that meets the floor give a window its softness.
-section: rooms
-also: materials
+section: materials
+also: rooms
 cover: linen-room
 pos: 30% 36%
 alt: Pale linen curtains beside a cream sofa and a curved wooden coffee table

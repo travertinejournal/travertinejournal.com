@@ -1,8 +1,8 @@
 title: Christmas Living Room Ideas: Calm, Elegant Decor for the Holidays
 meta: Christmas living room ideas for a calm and elegant home, from a soft white and gold palette to lit garlands, paper star lanterns, candles and layered textures.
 excerpt: A festive living room can feel serene, with a soft palette, warm light and a few beautiful gestures.
-section: rooms
-also: style
+section: style
+also: rooms
 cover: xmas-taupe-living
 pos: 50% 55%
 alt: Taupe living room with a small Christmas tree, a gilded arched mirror, cream armchairs and a round coffee table

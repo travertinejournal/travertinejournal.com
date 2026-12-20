@@ -1,0 +1,81 @@
+{
+ "hero_new": [
+  "grand-hotel-interiors",
+  "entryway-and-hallway-ideas",
+  "travertine-guide"
+ ],
+ "mats": [
+  [
+   "marble",
+   "Marble",
+   "bt-marble-gallery",
+   "50% 50%"
+  ],
+  [
+   "travertine",
+   "Travertine",
+   "tv-terrace-texture",
+   "50% 50%"
+  ],
+  [
+   "walnut",
+   "Walnut",
+   "lv-walnut-wall",
+   "50% 30%"
+  ],
+  [
+   "oak",
+   "Oak",
+   "lv-oak-slats-fire",
+   "35% 50%"
+  ],
+  [
+   "brass",
+   "Brass",
+   "bt-gold-shower",
+   "50% 50%"
+  ],
+  [
+   "boucle",
+   "Bouclé",
+   "lv-boucle",
+   "50% 70%"
+  ],
+  [
+   "linen",
+   "Linen",
+   "bd-linen-sun",
+   "50% 50%"
+  ]
+ ],
+ "rooms": [
+  [
+   "living-room-ideas",
+   "Living rooms",
+   "lv-crystal-flowers",
+   "40% 50%",
+   "Double-height living room with a chandelier of crystal blossoms and pale coral sofas"
+  ],
+  [
+   "bedroom-ideas",
+   "Bedrooms",
+   "bd-gold-drapes",
+   "50% 50%",
+   "Classic bedroom with a carved upholstered bed and gold and silver curtains"
+  ],
+  [
+   "luxury-kitchen-design-ideas",
+   "Kitchens",
+   "lk-sage-chandelier",
+   "50% 50%",
+   "Sage green kitchen with a white stone island and a glass bubble chandelier"
+  ],
+  [
+   "bathroom-ideas",
+   "Bathrooms",
+   "bt-copper-tub",
+   "50% 50%",
+   "Classic bathroom with a copper freestanding bath under an arched alcove and a brass chandelier"
+  ]
+ ]
+}
