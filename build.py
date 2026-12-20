@@ -118,7 +118,7 @@ def main():
         ld["datePublished"]=a['date'];ld=[ld,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":t}} for q,t in a['faq']]}]
         toc=''.join('<li><a href="#%s">%s</a></li>'%(i,re.sub(r'^\d+\. ','',t)) for i,t in a['toc'])
         latest=''.join(f'<li><a href="{x["url"]}">{e(x["title"])}</a><span>{day(x)}</span></li>' for x in [y for y in A if y is not a][:4])
-        page(a['url'],a['title'],a['meta'],f'''<article class="story"><header class="wrap"><p class="lab"><a href="{a['section']}.html">{e(SEC[a['section']][0])}</a></p><h1>{e(a['title'])}</h1></header><figure class="hero">{im(a['cover'],a['alt'],pos=a['pos'],lazy=False)}{by(a['cover'])}</figure>
+        page(a['url'],a['title'],a['meta'],f'''<article class="story"><header class="wrap"><p class="lab"><a href="{a['section']}.html">{e(SEC[a['section']][0])}</a></p><h1>{e(a['title'])}</h1></header><figure class="hero {"h-tall" if size(a["cover"])[1]>size(a["cover"])[0] else "h-wide"}">{im(a['cover'],a['alt'],pos=a['pos'],lazy=False)}{by(a['cover'])}</figure>
 <div class="wrap byline"><p><img src="img/icon.png" width="44" height="44" alt=""><span>By <b>The Travertine Journal</b></span><time datetime="{a['date']}">{day(a)}</time><span>{a['mins']} min read</span></p>{share(a)}</div>
 <div class="wrap cols"><div class="read"><p class="ex">{e(a['excerpt'])}</p><section class="box take"><h2>Key takeaways</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in a['points'])}</ul></section><div class="text">{a['html']}</div>
 <section class="box check"><h2>{e(a['check'][0])}</h2><ul>{''.join(f'<li><label><input type="checkbox"> <span>{e(x)}</span></label></li>' for x in a['check'][1])}</ul></section>
