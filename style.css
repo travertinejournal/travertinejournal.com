@@ -86,3 +86,7 @@ main:has(>.split:last-child)+.band{background:var(--paper)}
 .vid{display:flex;flex-direction:column;align-items:center;gap:12px;margin:2.4em 0}.vid figcaption{text-align:center}.vid .short.wide{width:100%;max-width:100%;aspect-ratio:16/9}.vid .short img{width:100%;object-fit:cover}
 
 .story .hero{max-width:1240px;margin:0 auto!important;padding:0 clamp(16px,4vw,40px)}.story .hero img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px}.story .hero.h-tall{max-width:760px}.story .hero.h-tall img{aspect-ratio:4/5;max-height:86vh}.story .hero figcaption{padding-inline:0}
+
+.story .hero img{aspect-ratio:3/2;height:auto;width:100%;object-fit:cover;max-height:none}.story .hero.h-tall,.story .hero{max-width:1240px}
+
+.story .hero{max-width:1000px}
