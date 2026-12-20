@@ -23,7 +23,7 @@ day=lambda a,f='%-d %B %Y':datetime.date.fromisoformat(a['date']).strftime(f)
 def share(a):
     u=URL+a['url'];q=quote(u,safe='');t=quote(a['title'],safe='');m=quote(f"{URL}img/{a['cover']}.jpg",safe='')
     L=(('Pinterest',f'https://www.pinterest.com/pin/create/button/?url={q}&media={m}&description={t}'),('WhatsApp',f'https://wa.me/?text={t}%20{q}'),('Facebook',f'https://www.facebook.com/sharer/sharer.php?u={q}'),('X',f'https://twitter.com/intent/tweet?url={q}&text={t}'),('Email',f'mailto:?subject={t}&body={q}'))
-    return '<div class="share"><span>Share this story</span>'+''.join(f'<a href="{e(h)}"'+('' if h[:4]=='mail' else ' target="_blank" rel="noopener"')+f'>{n}</a>' for n,h in L)+f'<button type="button" data-copy="{u}">Copy link</button></div>'
+    return '<div class="share"><span>Share this story</span>'+''.join(f'<a href="{e(h)}"'+('' if h[:4]=='mail' else ' target="_blank" rel="noopener"')+(' data-pin-custom="true"' if n=='Pinterest' else '')+f'>{n}</a>' for n,h in L)+f'<button type="button" data-copy="{u}">Copy link</button></div>'
 def form(i):
     return f'<form class="sub" id="{i}" method="post" action="{e(MAIL)}"'+('' if MAIL else ' data-preview')+f'><label for="{i}-e">Your email address</label><div><input id="{i}-e" type="email" name="{MAIL_FIELD}" required autocomplete="email" placeholder="name@example.com"><button class="btn">Subscribe</button></div><p class="note" role="status">You can unsubscribe at any time. Read our <a href="privacy.html">Privacy Policy</a>.</p></form>'
 def play(cls=''):
@@ -60,7 +60,7 @@ def load():
         x=markdown.markdown(b,extensions=['attr_list','sane_lists'])
         x=re.sub(r'<p>VIDEO(\d+)</p>',lambda m:V[int(m[1])],x)
         def fig(m):
-            s=m[0];alt=re.search('alt="([^"]*)"',s)[1];k,ar=re.search('src="([^"]*)"',s)[1].split('|');return f'<figure class="{"tall" if ar=="4 / 5" else "wide"}">{im(k,html.unescape(alt),ar)}<a class="pin" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?url={quote(URL+p+".html",safe="")}&amp;media={quote(URL+"img/"+k+".jpg",safe="")}&amp;description={quote(html.unescape(alt),safe="")}" aria-label="Save this photo to Pinterest">Save to Pinterest</a>{by(k)}</figure>'
+            s=m[0];alt=re.search('alt="([^"]*)"',s)[1];k,ar=re.search('src="([^"]*)"',s)[1].split('|');return f'<figure class="{"tall" if ar=="4 / 5" else "wide"}">{im(k,html.unescape(alt),ar)}<a class="pin" data-pin-custom="true" target="_blank" rel="noopener" href="https://www.pinterest.com/pin/create/button/?url={quote(URL+p+".html",safe="")}&amp;media={quote(URL+"img/"+k+".jpg",safe="")}&amp;description={quote(html.unescape(alt),safe="")}" aria-label="Save this photo to Pinterest">Save to Pinterest</a>{by(k)}</figure>'
         a['html']=re.sub(r'<p><img [^>]*></p>',fig,re.sub(r'\((\S+?)\|(\d) / (\d)\)',r'(\1|\2 / \3)',x)) ;a['url']=p+'.html'
         a['html']=re.sub(r'<h2>(.*?)</h2>',lambda m:f'<h2 id="{slug(m[1])}">{m[1]}</h2>',a['html']);a['toc']=re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',a['html']);A.append(a)
     return A
