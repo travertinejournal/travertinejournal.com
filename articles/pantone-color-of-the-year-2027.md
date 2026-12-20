@@ -3,9 +3,9 @@ meta: Pantone Color of the Year 2027 is Aqua Splash (14-4812). See how to use th
 excerpt: A clear blue-green with the brightness of shallow water, and the colour pairings and finishes that make it feel elegant at home.
 section: light
 also: style
-cover: aqua-curved-sofa
-pos: 50% 60%
-alt: Curved teal velvet sofa on a brass base beside a tall leafy plant under a string of globe pendant lights
+cover: aqua-villa-pool
+pos: 50% 50%
+alt: White seaside villa terrace with a timber pergola, woven dining chairs and a long aqua infinity pool running towards the sea
 date: 2026-12-20
 ---
 Pantone has chosen Aqua Splash, PANTONE 14-4812, as its Color of the Year 2027. Announced on 1 December 2026, the shade is a fresh blue-green that the Pantone Color Institute links to open water, renewal and a calmer relationship with our screens. After three gentle neutral years, with Peach Fuzz in 2024, Mocha Mousse in 2025 and Cloud Dancer in 2026, colour has returned to the front of the room.
@@ -30,7 +30,9 @@ A single sofa, chair or rug in Aqua Splash gives a neutral living room a clear f
 
 In the living room above, a pale grey sofa and two teal tub chairs share the colour through cushions, so the aqua appears in several places at a similar strength. Repeating the shade three times across a room, at different heights, keeps it balanced. The seascape photographs on the wall tie the scheme back to the water that inspired it.
 
-For a more luxurious look, choose a curved sofa in teal velvet on a brass plinth, as in the opening image, and surround it with warm white plaster and dark timber. Brass warms the blue-green beautifully, and the curve softens a colour that could otherwise feel cool.
+For a more luxurious look, choose a curved sofa in teal velvet on a brass plinth, as below, and surround it with warm white plaster and dark timber. Brass warms the blue-green beautifully, and the curve softens a colour that could otherwise feel cool.
+
+![Curved teal velvet sofa on a brass base beside a tall leafy plant under a string of globe pendant lights](aqua-curved-sofa|4 / 5)
 
 ## Dress it in velvet and brass for evening
 
