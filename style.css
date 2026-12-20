@@ -82,3 +82,5 @@ aside{display:grid;gap:20px;align-content:start}.toc ol{counter-reset:n;gap:2px}
 main:has(>.split:last-child)+.band{background:var(--paper)}
 @media(min-width:1001px){aside{display:flex;flex-direction:column}.film{position:sticky;top:24px}}
 @media(max-width:1000px){.toc{display:none}}
+
+.vid{display:flex;flex-direction:column;align-items:center;gap:12px;margin:2.4em 0}.vid figcaption{text-align:center}.vid .short.wide{width:100%;max-width:100%;aspect-ratio:16/9}.vid .short img{width:100%;object-fit:cover}
