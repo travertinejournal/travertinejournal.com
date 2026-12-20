@@ -148,7 +148,7 @@ A glass box fireplace burns beside the bed in this cosy room, reflected in dark 
 
 ### 22. Emerald bedding by a window
 
-![Bedroom with deep emerald green bedding, a dark upholstered headboard, a large window and a potted plant](bd-emerald)
+![Bedroom with deep emerald green bedding, a dark upholstered headboard, a large window and a potted plant](bd-emerald|4 / 5)
 
 Deep emerald bedding and a dark headboard give this bedroom rich colour without painting a single wall. A potted plant by the window repeats the green. Changing bedding with the seasons is the quickest way to refresh a bedroom.
 
