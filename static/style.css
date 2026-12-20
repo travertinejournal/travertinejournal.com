@@ -90,3 +90,5 @@ main:has(>.split:last-child)+.band{background:var(--paper)}
 .story .hero img{aspect-ratio:3/2;height:auto;width:100%;object-fit:cover;max-height:none}.story .hero.h-tall,.story .hero{max-width:1240px}
 
 .story .hero{max-width:1000px}
+
+.text h3{font-family:Cormorant,Georgia,serif;font-weight:600;font-size:clamp(25px,2.3vw,31px);line-height:1.2;margin:1.6em 0 .5em;color:var(--ink,#211b17)}
