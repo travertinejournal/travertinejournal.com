@@ -6,7 +6,7 @@ also: materials
 cover: lk-marble-gallery
 pos: 50% 50%
 alt: Long gallery kitchen with a white marble waterfall island, green velvet bar stools, tall oak cabinetry and a grey stone floor beside floor-length sheer curtains
-date: 2026-12-20
+date: 2026-12-16
 ---
 A luxury kitchen is built from a handful of confident decisions: one generous stone, one warm metal, cabinetry made with care and light that flatters everything it touches. Size helps, yet the most beautiful kitchens are often the ones where every surface has been chosen to work with the next.
 

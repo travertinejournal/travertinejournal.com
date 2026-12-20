@@ -6,7 +6,7 @@ also: rooms
 cover: trend-checker-floor
 pos: 50% 55%
 alt: Formal dining room with terracotta panelled walls, a crystal chandelier, antique upholstered chairs and a black and white marble chequerboard floor
-date: 2026-12-20
+date: 2026-12-07
 ---
 The interior design trends for 2027 share one clear direction: homes are becoming more personal, more grounded and more generous. Designers interviewed for the year ahead describe clients who want rooms with character and history, furniture that will last for decades and colour drawn from nature. Matching sets, stark grey and fast, disposable decor are fading.
 

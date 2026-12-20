@@ -6,7 +6,7 @@ also: style
 cover: aqua-villa-pool
 pos: 50% 50%
 alt: White seaside villa terrace with a timber pergola, woven dining chairs and a long aqua infinity pool running towards the sea
-date: 2026-12-20
+date: 2026-12-03
 ---
 Pantone has chosen Aqua Splash, PANTONE 14-4812, as its Color of the Year 2027. Announced on 1 December 2026, the shade is a fresh blue-green that the Pantone Color Institute links to open water, renewal and a calmer relationship with our screens. After three gentle neutral years, with Peach Fuzz in 2024, Mocha Mousse in 2025 and Cloud Dancer in 2026, colour has returned to the front of the room.
 

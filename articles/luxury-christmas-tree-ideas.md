@@ -6,7 +6,7 @@ also: light
 cover: velvet-bows
 pos: 50% 45%
 alt: Red velvet ribbon bows with long tails on a Christmas tree with warm white lights
-date: 2026-12-20
+date: 2026-12-13
 ---
 The most memorable Christmas trees share a quiet confidence. They glow from deep inside the branches, they carry one colour story from the top to the floor, and every ornament looks as though it was chosen for its exact spot. The effect feels luxurious, yet it rests on a handful of decisions you can make in a single afternoon.
 
