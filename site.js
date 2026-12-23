@@ -8,7 +8,7 @@ document.querySelectorAll('[data-yt]').forEach(a=>a.addEventListener('click',e=>
   if(!/(^|\.)travertinejournal\.com$/.test(location.hostname))return; // elsewhere the link opens YouTube
   e.preventDefault();const f=document.createElement('iframe');
   f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&playsinline=1&rel=0';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
-  f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus()}));
+  f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus({preventScroll:true})}));
 // Preview only: the form has no email service yet
 document.querySelectorAll('form[data-preview]').forEach(f=>f.addEventListener('submit',e=>{
   e.preventDefault();f.querySelector('.note').textContent='Sign-up opens when the website goes live.'}));
